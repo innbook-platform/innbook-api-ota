@@ -141,6 +141,10 @@ The REST API remains available and is used to:
 - Perform other supported API operations.
 
 Socket notifications provide information about changes, while REST API methods can be used to retrieve additional details and manage data.
+## Documentation
+- [Official Website](https://inn-book.com)
+- [Inn-Book OTA API — Extended Documentation](https://inn-book.com/api/ota)
+- 
 ## License
 
 MIT License
