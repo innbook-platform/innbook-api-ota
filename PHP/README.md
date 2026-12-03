@@ -86,7 +86,8 @@ Never commit real API keys, passwords or hotel credentials to a public repositor
 
 ## Documentation
 
-Documentation
+- [Official Website](https://inn-book.com)
+- [Inn-Book OTA API — Extended Documentation](https://inn-book.com/api/ota)
 
 Inn-Book OTA API — REST API
 
