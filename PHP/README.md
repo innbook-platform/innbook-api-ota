@@ -89,14 +89,6 @@ Never commit real API keys, passwords or hotel credentials to a public repositor
 - [Official Website](https://inn-book.com)
 - [Inn-Book OTA API — Extended Documentation](https://inn-book.com/api/ota)
 
-Inn-Book OTA API — REST API
-
-Inn-Book OTA API — Extended Documentation
-
-Repository
-
-Inn-Book API OTA on GitHub
-
 ## License
 
 MIT
